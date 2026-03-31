@@ -1,11 +1,11 @@
-# Autohub Serbia - Design Document
+﻿# Autohub Moldova - Design Document
 
 ## Brand Overview
-**Company Name:** Autohub Serbia (formerly Adriatic Auto Service)  
+**Company Name:** Autohub Moldova  
 **Industry:** Auto Repair & Maintenance  
-**Location:** Belgrade, Serbia  
-**Target Audience:** Car owners, tourists, locals, urgent repair clients  
-**Language:** Serbian
+**Location:** Chisinau, Moldova  
+**Target Audience:** Car owners in Chisinau and across Moldova, locals, fleet clients, urgent repair clients  
+**Language:** Romanian
 
 ---
 
@@ -145,3 +145,4 @@
 3. Diagnostic equipment - modern technology
 4. Mechanic portrait - trust building
 5. Car service - various angles
+
